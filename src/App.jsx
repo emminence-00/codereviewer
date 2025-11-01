@@ -11,8 +11,8 @@ import Loader from "./components/Loader";
 import toast, { Toaster } from 'react-hot-toast';
 import { ThemeProvider, useTheme } from "./contexts/ThemeContext";
 
-// The client gets the API key from the environment variable `GEMINI_API_KEY`.
-const ai = new GoogleGenAI({apiKey:`AIzaSyDN0Ewn9o-iPLKpszQFRcb9G6gwgGqQi-Y`});
+// The client gets the API key from the environment variable `VITE_GEMINI_API_KEY`.
+const ai = new GoogleGenAI({apiKey:import.meta.env.VITE_GEMINI_API_KEY ?? ''});
 
 async function reviewPrompt(code,selectedOption) {
   const response = await ai.models.generateContent({
@@ -88,6 +88,7 @@ function App() {
     setLoading(true);
     let fixed = await fixPrompt(code, selectedOption);
     setCode(fixed);
+    toast.success("Code fixed into the editor!", )
     setLoading(false);
   };
 
