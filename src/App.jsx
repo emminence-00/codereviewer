@@ -88,7 +88,7 @@ function App() {
     setLoading(true);
     let fixed = await fixPrompt(code, selectedOption);
     setCode(fixed);
-    toast.success("Code fixed into the editor!", )
+    toast.success("Code fixed into your editor!", )
     setLoading(false);
   };
 
