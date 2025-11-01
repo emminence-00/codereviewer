@@ -1,0 +1,144 @@
+:root {
+  --bg-primary: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+  --bg-secondary: #141414;
+  --bg-tertiary: #0d0d0d;
+  --bg-quaternary: #1f1f1f;
+  --bg-quinary: #252525;
+  --bg-senary: #2d2d2d;
+  --bg-septenary: #323232;
+  --bg-octonary: #3b3b3b;
+  --bg-nonary: #0f0f0f;
+  --bg-decimal: #1a1a1a;
+  --text-primary: #fff;
+  --text-secondary: #e5e5e5;
+  --text-tertiary: #cccccc;
+  --text-quaternary: #888;
+  --text-quinary: #ffffff;
+  --border-primary: #2d2d2d;
+  --border-secondary: #3f3f46;
+  --border-tertiary: #4b4b4b;
+  --border-quaternary: #4b4b4b;
+  --accent-primary: #3f3f46;
+  --accent-secondary: #ccc;
+  --shadow-primary: rgba(0,0,0,0.4);
+}
+
+[data-theme="light"] {
+  --bg-primary: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f8f9fa;
+  --bg-quaternary: #ffffff;
+  --bg-quinary: #ffffff;
+  --bg-senary: #e9ecef;
+  --bg-septenary: #f1f3f4;
+  --bg-octonary: #e3f2fd;
+  --bg-nonary: #ffffff;
+  --bg-decimal: #e9ecef;
+  --text-primary: #212529;
+  --text-secondary: #495057;
+  --text-tertiary: #6c757d;
+  --text-quaternary: #adb5bd;
+  --text-quinary: #212529;
+  --border-primary: #dee2e6;
+  --border-secondary: #ced4da;
+  --border-tertiary: #adb5bd;
+  --border-quaternary: #6c757d;
+  --accent-primary: #007bff;
+  --accent-secondary: #495057;
+  --shadow-primary: rgba(0,0,0,0.1);
+}
+
+body{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+}
+
+* {
+  border-radius: 8px;
+}
+
+button, input, select {
+  border-radius: 12px;
+}
+
+/* Markdown styling */
+.markdown-content {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3,
+.markdown-content h4,
+.markdown-content h5,
+.markdown-content h6 {
+  color: var(--text-quinary);
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  font-weight: 600;
+}
+
+.markdown-content h1 { font-size: 1.5em; }
+.markdown-content h2 { font-size: 1.3em; }
+.markdown-content h3 { font-size: 1.1em; }
+
+.markdown-content p {
+  margin-bottom: 1em;
+}
+
+.markdown-content code {
+  background-color: var(--bg-senary);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  font-size: 0.9em;
+}
+
+.markdown-content pre {
+  background-color: var(--bg-quaternary);
+  border: 1px solid var(--border-secondary);
+  border-radius: 6px;
+  padding: 12px;
+  overflow-x: auto;
+  margin: 1em 0;
+}
+
+.markdown-content pre code {
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+}
+
+.markdown-content ul,
+.markdown-content ol {
+  margin-bottom: 1em;
+  padding-left: 1.5em;
+}
+
+.markdown-content li {
+  margin-bottom: 0.5em;
+}
+
+.markdown-content blockquote {
+  border-left: 4px solid var(--border-tertiary);
+  padding-left: 1em;
+  margin: 1em 0;
+  color: var(--text-tertiary);
+  font-style: italic;
+}
+
+.markdown-content strong {
+  font-weight: 600;
+  color: var(--text-quinary);
+}
+
+.markdown-content em {
+  font-style: italic;
+  color: var(--text-tertiary);
+}
